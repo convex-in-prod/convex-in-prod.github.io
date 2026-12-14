@@ -1,0 +1,10 @@
+{
+  "name": "convex",
+  "version": "1.51.2+convex-in-prod.5324e1acabf4",
+  "sourceSha": "5324e1acabf493768569f24545519ebb19e94faa",
+  "upstreamBaseSha": "a463735cd3a2253db9c19d49561bf78cfdaee19f",
+  "artifact": "convex.tgz",
+  "sha512": "09b07e6ef6d25fa081dff7e12feb7001dc35bd7dd9fb239a28b0096d70476c0f12212bdf5bf01197c8e0ee0489eaeab6318397135a984dbdee56f0f33b25e414",
+  "integrity": "sha512-CbB+bvbSX6CB3/fhL+twAdw1vX3Z+yOaKLAJbXBHbA8SISvfW/ARl8jg7gSJ6uq2MYOXE1qYTb3uVvDzOyXkFA==",
+  "buildRun": "https://github.com/convex-in-prod/convex-js/actions/runs/49183410396"
+}
